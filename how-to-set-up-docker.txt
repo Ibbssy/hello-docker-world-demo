@@ -1,0 +1,23 @@
+Create a Dockerfile for your application
+
+Start from a parent image or "base image"
+
+Fill out Dockerfile with rest of set-up instructions, as if running application locally
+
+Start Colima or equivalent service to use Docker
+    > colima start
+
+Build docker image
+    > docker build -t my-docker-app:1.0 .
+
+Run docker container
+    > docker run --name web-app -d -p 3000:3000 my-docker-app:1.0
+
+Check docker logs
+    > docker logs web-app [OR ID]
+
+Stop container
+    > docker stop web-app [OR ID]
+
+Stop Colima and Finish
+    > colima stop
